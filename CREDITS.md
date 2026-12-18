@@ -5,7 +5,7 @@ All photos are CC0 / public domain, found via Openverse and self-hosted in img/.
 - img/hero-wedding.jpg: "Lights converging to the top of a pole in a Indian wedding function." by Meher Bala (CC0, wordpress) https://wordpress.org/photos/photo/68165be12b/
 - img/hero-desert.jpg: "Silhouette of a Camel in the desert dunes." by salsel (CC0, wordpress) https://wordpress.org/photos/photo/45665573fd/
 - img/hero-portrait.jpg: "Mehandi design, elaborate henna artwork on two hands, going up the arms" by Sharankrishna VP (CC0, wordpress) https://wordpress.org/photos/photo/509654b177/
-- img/hero-street.jpg: "Free bust street India image" by unknown (CC0, rawpixel) https://www.rawpixel.com/image/5912789/image-public-domain-people-free
+- img/hero-street.jpg: "The marble imperial Jharoka (throne balcony) at Agra&hellip;" by 11723832 (CC0, wordpress) https://wordpress.org/photos/photo/2916b1ce0a/
 - img/cat-wedding.jpg: "Free Indian wedding photo" by unknown (CC0, rawpixel) https://www.rawpixel.com/image/5919721/free-indian-wedding-photo-public-domain-cc0
 - img/cat-drone.jpg: "Aerial view of a recreational and resort complex&hellip;" by 23581842 (CC0, wordpress) https://wordpress.org/photos/photo/1286afdcdf/
 - img/cat-portrait.jpg: "Indian bride traditional dress" by unknown (CC0, rawpixel) https://www.rawpixel.com/image/6029712/photo-image-public-domain-wedding-person
